@@ -24,8 +24,6 @@ Para pagar Sitrus Coin a outro jogador, use **/pay valor Nome**, nesta ordem. As
 
 A primeira e principal moeda do servidor. É obtida através de vendas, tanto de Pokémon quanto de plantações, além de eventos, missões e outros. Serve para compra de itens (Held Items) e negociações via GTS.
 
-<figure><img src="../.gitbook/assets/moedaseconomia/02.png" alt="Interface da loja A Loja, ID 001"><figcaption>Interface da loja A Loja, ID 001</figcaption></figure>
-
 ## Cristais
 
 Disponíveis após a atualização da 1.8.
@@ -42,7 +40,9 @@ A moeda da Ranqueada. Você a obtém após batalhar na Arena Ranqueada. Estes tr
 
 ## Moedas dos Exploradores
 
-A moeda obtida através de missões, Raids de Cristal e Global, além de eventos, ou sendo comprada na Loja Ranqueada. Esta é a moeda mais importante atualmente. Com ela é possível obter itens de forma, itens de mecânica, Mega Pedras e os próprios Pokémon Lendários.
+A moeda obtida através de missões, Raids de Cristal e Global, além de eventos, ou sendo comprada na Loja Ranqueada. Esta é a moeda mais importante atualmente. Com ela você compra na **Loja dos Exploradores**: itens de forma, itens de mecânica, Mega Pedras e os próprios Pokémon Lendários.
+
+<figure><img src="../.gitbook/assets/moedaseconomia/02.png" alt="Loja dos Exploradores (A Loja, ID 001)"><figcaption>Loja dos Exploradores</figcaption></figure>
 
 Esta moeda pode ser negociada através da compra no Gerente do Banco, que se localiza na Ordem dos Exploradores, com uma pequena taxa de conversão da moeda na carteira para a moeda física.
 
