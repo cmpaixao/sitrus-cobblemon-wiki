@@ -6,7 +6,7 @@ Na Região de Sintra existem **três** tipos de raid. Cada um funciona de um jei
 | --- | --- | --- | --- |
 | **Raids de Cristais** | Estruturas no mapa | Interaja no cristal ativo | Pokémon da raid, **sozinho** |
 | **Raids de Aventuras** | Cristal com feixe rosa | Use **Raidite** | **3 ondas** terastalizadas + **chefe** (pseudo-lendário ou fóssil, 6–7 estrelas) |
-| **Raid Global** | Arena Celestial | Relógio de 3 em 3 horas | Outros jogadores (ranking) |
+| **Raid Global** | Arena Celestial | De **4 em 4 horas** + lendários terça e quinta às **20:30** | Outros jogadores (ranking) |
 
 {% hint style="info" %}
 Comece pelas **Raids de Cristais** para treinar. Mine **Raidite** nas camadas de diamante para as **Raids de Aventuras** (6 e 7 estrelas). A **Raid Global** é o evento competitivo da Arena.
@@ -190,29 +190,34 @@ Raids de 6 e 7 estrelas são conteúdo avançado. Não entre com time de inician
 
 Evento competitivo na **Arena Celestial** (montanhas geladas da Região de Sintra, sob o Trio da Criação). Você compete **contra outros jogadores**. A recompensa depende da **colocação** (dano e desempenho), não só de ter entrado.
 
+Não existe mais Raid Global “comum” nem “fragmentada”: **tudo é Raid Global**.
+
 <figure><img src="../.gitbook/assets/04 (1).png" alt="Bloco da Arena Celestial"><figcaption>Arena Celestial</figcaption></figure>
 
-### Horário (de 3 em 3 horas)
+### Horário (de 4 em 4 horas)
 
-`00:00` · `03:00` · `06:00` · `09:00` · `12:00` · `15:00` · `18:00` · `21:00`
+`00:00` · `04:00` · `08:00` · `12:00` · `16:00` · `20:00`
 
 Comando útil: `/raidglobal`.
 
-Há dois tipos no **mesmo relógio**:
+### Raid de lendários (terça e quinta)
 
-| Tipo | Tentativas por dia | Pokémon |
-| --- | --- | --- |
-| **Raid Global Comum** | 5 | Formas finais comuns (sem lendários, Ultra Beasts e paradoxos) |
-| **Raid Global Fragmentada** | 3 | Lendários, Ultra Beasts, paradoxos, iniciais e pseudo-lendários |
+Toda **terça** e toda **quinta**, às **20:30**, a Raid Global é de **lendários**.
+
+{% hint style="info" %}
+O relógio normal segue de 4 em 4 horas. O extra de lendário é só terça e quinta, às oito e meia da noite (`20:30`).
+{% endhint %}
 
 ### Recompensas por colocação
 
-| Colocação | Moedas |
+A recompensa é em **Moedas dos Exploradores**:
+
+| Colocação | Moedas dos Exploradores |
 | --- | --- |
-| 🥇 1º lugar | 100 |
-| 🥈 2º lugar | 80 |
-| 🥉 3º lugar | 60 |
-| 🎖️ Participante | 30 |
+| 🥇 1º lugar | 190 |
+| 🥈 2º lugar | 150 |
+| 🥉 3º lugar | 115 |
+| 🎖️ Participante | 55 |
 
 {% hint style="info" %}
 Quem termina mais alto leva mais. Quem só entra e sai fica na faixa de participante.

@@ -11,7 +11,7 @@ Existem **quatro** formas oficiais:
 1. **Loja dos Exploradores** — gaste **Moedas de Explorador** (missões da Ordem dos Exploradores) para comprar lendários e itens ligados a eles.
 2. **Empório de Cristais** — loja abastecida com o progresso das **Raids de Cristais**.
 3. **Raids de Cristais** — batalhas solo nas estruturas de cristal espalhadas pela Região de Sintra. Podem dropar recursos e, em alguns casos, caminhos até lendários. Veja [Raids](raids.md).
-4. **Raids Globais** — na Arena Celestial, de 3 em 3 horas. As **Raids Fragmentadas** enfrentam Lendários, Ultra Beasts, Paradoxos, iniciais e pseudo-lendários. A recompensa depende da **colocação**.
+4. **Raids Globais** — na Arena Celestial, de **4 em 4 horas** (`00, 04, 08, 12, 16, 20`). Toda **terça** e **quinta** às **20:30** tem Raid Global de **lendários**. A recompensa é em **Moedas dos Exploradores**, conforme a **colocação**. Veja [Raids](raids.md).
 
 {% hint style="success" %}
 Missões da Ordem dos Exploradores são o caminho mais estável de Moedas de Explorador. Sem elas, a loja dos exploradores fica cara.

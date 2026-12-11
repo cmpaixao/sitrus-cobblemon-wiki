@@ -66,7 +66,7 @@ Venda Pokémon pelo STS ou pratique breeding e venda no GTS. Veja também o guia
 
 ### O que são Raids Globais?
 
-Eventos na **Arena Celestial**, de **3 em 3 horas** (`00, 03, 06, 09, 12, 15, 18, 21`). As recompensas dependem da **colocação** no ranking da raid. Detalhes em [Raids](raids.md).
+Eventos na **Arena Celestial**, de **4 em 4 horas** (`00, 04, 08, 12, 16, 20`). Toda **terça** e **quinta** às **20:30** tem Raid Global de **lendários**. A recompensa é **Moedas dos Exploradores**, conforme a **colocação**. Detalhes em [Raids](raids.md).
 
 ### Como resgato os kits?
 
