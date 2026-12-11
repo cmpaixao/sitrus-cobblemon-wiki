@@ -45,7 +45,40 @@ Há duas texturas, no mesmo padrão do diamante (pedra mais acima, ardósia mais
 
 <figure><img src="../.gitbook/assets/raids/raidite-ore-deepslate.png" alt="Minério de Raidite na ardósia profunda"><figcaption>Minério de Raidite na ardósia profunda (deepslate)</figcaption></figure>
 
-Quebre o bloco, pegue o **Raidite** e guarde para abrir a **Raid de Aventuras**.
+Quebre o bloco, pegue o **Raidite** e guarde para abrir a **Raid de Aventuras** ou para craftar o **Amuleto de Captura**.
+
+***
+
+## 🧿 Amuleto de Captura
+
+O **Amuleto de Captura** aumenta a chance de **pegar o Pokémon da raid**.
+
+Ele vale nas **Raids de Cristais** (raids normais) e nas **Raids de Aventuras**. **Não** substitui a Pokébola: você continua jogando a bola, só que a captura fica mais fácil.
+
+<figure><img src="../.gitbook/assets/raids/amuleto-captura.png" alt="Amuleto de Captura"><figcaption>Amuleto de Captura</figcaption></figure>
+
+### O que ele faz
+
+1. **Dobra a chance de captura** nas raids normais e nas de aventura (multiplicador inicial **x2**).
+2. **Cada Master Ball** colocada no amuleto **sobe esse multiplicador**. Quanto mais Master Balls você investir, maior a chance de capturar.
+
+{% hint style="info" %}
+Resumo: 1 amuleto = captura em dobro. Cada Master Ball extra no amuleto = multiplicador ainda maior.
+{% endhint %}
+
+### Como craftar
+
+Na mesa de trabalho:
+
+| | | |
+| --- | --- | --- |
+| Raidite | Estrela do Nether | Raidite |
+| Raidite | **Master Ball** | Raidite |
+| Raidite | Raidite | Raidite |
+
+**Materiais:** 7 Raidite + 1 Estrela do Nether + 1 Master Ball.
+
+<figure><img src="../.gitbook/assets/raids/amuleto-captura-craft.png" alt="Receita do Amuleto de Captura"><figcaption>Receita do Amuleto de Captura</figcaption></figure>
 
 ***
 
@@ -80,7 +113,7 @@ Itens para treinar o time, vender ou avançar no servidor, por exemplo:
 Esses recursos também alimentam o **Empório de Cristais** (veja [Lendários](lendarios.md)).
 
 {% hint style="warning" %}
-As Raids de Cristais são pesadas para iniciantes. Monte um time com cura e vantagem de tipo antes de entrar.
+As Raids de Cristais são pesadas para iniciantes. Monte um time com cura e vantagem de tipo antes de entrar. O [Amuleto de Captura](#amuleto-de-captura) dobra a chance de pegar o Pokémon da raid.
 {% endhint %}
 
 ***
@@ -114,7 +147,7 @@ Guarde Raidite extra. Cada entrada consome o minério; vale a pena minerar um es
 {% endhint %}
 
 {% hint style="warning" %}
-Raids de 6 e 7 estrelas são conteúdo avançado. Não entre com time de iniciante.
+Raids de 6 e 7 estrelas são conteúdo avançado. Não entre com time de iniciante. Leve o [Amuleto de Captura](#amuleto-de-captura) se quiser aumentar a chance de capturar o pseudo-lendário ou o fóssil.
 {% endhint %}
 
 ***
