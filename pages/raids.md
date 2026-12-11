@@ -1,100 +1,135 @@
-# ⚔️ **Raids**
+# ⚔️ Raids
 
-Na Região de Sintra existem dois desafios de Raid: as **Raids de Cristais**, batalhas solo nas estruturas espalhadas pelo mapa, e a **Raid Global**, disputada na Arena Celestial contra outros treinadores.
+Na Região de Sintra existem **três** desafios de Raid. Cada um funciona de um jeito:
+
+| Tipo | Onde | Como entra | Contra quem |
+| --- | --- | --- | --- |
+| **Raids de Cristais** | Estruturas no mapa | Interage no cristal ativo | Solo, contra o Pokémon da raid |
+| **Raids de Aventuras** | Instância de aventura | Usa **Raidite** (minério) | Conteúdo de aventura da raid |
+| **Raid Global** | Arena Celestial | Relógio de 3 em 3 horas | Outros jogadores, ranking |
+
+{% hint style="info" %}
+Comece pelas **Raids de Cristais** para treinar. Mine **Raidite** nas camadas de diamante para as **Raids de Aventuras**. A **Raid Global** é o evento competitivo da Arena.
+{% endhint %}
+
+***
+
+## 💎 Raidite — a chave das Raids de Aventuras
+
+**Raidite** é o minério que **libera a entrada** nas Raids de Aventuras. Sem Raidite, você não entra nesse modo.
+
+<figure><img src="../.gitbook/assets/raids/raidite-item.png" alt="Raidite"><figcaption>Raidite (item)</figcaption></figure>
+
+### Onde minerar
+
+O Raidite nasce **nas mesmas camadas em que o diamante é mais comum** no Minecraft atual (1.18+):
+
+1. Caves profundas, **entre Y = -64 e Y = 16**.
+2. O **pico** de diamante (e do Raidite) fica **perto de Y = -59**.
+3. Leve picareta de ferro ou melhor, tocha e comida: é o mesmo andar da mineração de diamante.
+
+{% hint style="success" %}
+Dica: se você já sabe farmar diamante, mine no mesmo sítio. Onde aparece diamante, o Raidite também pode aparecer.
+{% endhint %}
+
+### Como reconhecer o minério
+
+Há duas texturas, iguais à lógica do diamante (pedra em cima, ardósia embaixo):
+
+| Bloco | Onde costuma aparecer |
+| --- | --- |
+| **Minério de Raidite** (pedra cinza) | Parte mais alta da faixa (perto de Y 0 a 16) |
+| **Minério de Raidite de ardósia profunda** (deepslate) | Parte baixa (Y negativo, principalmente perto de **-59**) |
+
+<figure><img src="../.gitbook/assets/raids/raidite-ore-stone.png" alt="Minério de Raidite na pedra"><figcaption>Minério de Raidite na pedra</figcaption></figure>
+
+<figure><img src="../.gitbook/assets/raids/raidite-ore-deepslate.png" alt="Minério de Raidite na ardósia profunda"><figcaption>Minério de Raidite na ardósia profunda (deepslate)</figcaption></figure>
+
+Quebre o bloco, pegue o **Raidite** e guarde para abrir a **Raid de Aventuras**.
+
+***
 
 ## ⚔️ Raids de Cristais
 
-{% hint style="info" %}
-As Raids de Cristais são batalhas especiais contra Pokémon poderosos que aparecem dentro das Raids, estruturas brilhantes espalhadas pela **Região de Sintra**.
-{% endhint %}
+Batalhas **solo** nas estruturas brilhantes espalhadas pela **Região de Sintra**. Não precisa de Raidite.
 
-<figure><img src="../.gitbook/assets/raids/01.png" alt="Cristal de Raid"><figcaption>Cristal de Raid</figcaption></figure>
+<figure><img src="../.gitbook/assets/01 (3).png" alt="Cristal de Raid"><figcaption>Cristal de Raid</figcaption></figure>
 
-## 🔍 Encontrando uma Raid
+### Passo a passo
 
-As Raids surgem naturalmente pela Região de Sintra.
+1. Vá até o **spawn** (`/spawn`) e explore a Região de Sintra.
+2. Procure um cristal com **feixe de luz colorido** (a cor segue o tipo da raid). Sem o feixe, a raid está em recarga.
+3. Interaja no cristal ativo. Você é teleportado para a arena.
+4. Batalhe **sozinho** contra o Pokémon da raid (status altos e habilidades extras).
+5. Depois da luta a estrutura entra em recarga e volta a ficar ativa com o tempo.
 
-Quando estão ativas, emitem um **feixe de luz colorido** (de acordo com a tipagem da Raid), indicando que há um Pokémon de Raid pronto para ser desafiado.
+<figure><img src="../.gitbook/assets/02 (1).jpg" alt="Estrutura de Raid ativa com feixe de luz"><figcaption>Raid ativa com feixe de luz</figcaption></figure>
 
-<figure><img src="../.gitbook/assets/raids/02.jpg" alt="Estrutura de Raid ativa com feixe de luz"><figcaption>Estrutura de Raid ativa com feixe de luz</figcaption></figure>
+<figure><img src="../.gitbook/assets/03 (1).jpg" alt="Batalha contra o Pokémon da Raid"><figcaption>Batalha na Raid de Cristal</figcaption></figure>
 
-## 🧠 Iniciando a Raid
+### Recompensas das Raids de Cristais
 
-Ao interagir com uma Raid ativa, você é teletransportado para a arena do Pokémon e deve batalhar contra ele. As Raids de Cristais são **solos**: você sozinho contra o Pokémon da Raid.
+Itens para treinar o time, vender ou avançar no servidor, por exemplo:
 
-## 💥 Durante a batalha
+* Poções, Mochis, Vitaminas, Penas de EV
+* Doces de Experiência e Doces de IV
+* Upgrade, Gemas de Tipagem, Itens de Segurar
+* TR Blank, Dubious Disc, Barra de Netherite
+* Poké Balls, Mega Pedras, Ability Patch
 
-Você e seus Pokémon enfrentam um Pokémon de Raid com **status elevados** e habilidades especiais, o que deixa o desafio bem mais intenso.
-
-<figure><img src="../.gitbook/assets/raids/03.jpg" alt="Batalha contra o Pokémon da Raid"><figcaption>Batalha contra o Pokémon da Raid</figcaption></figure>
-
-## 🎁 Recompensas
-
-Ao participar das Raids, você pode receber itens valiosos. Eles servem para melhorar seus Pokémon, aumentar atributos ou gerar lucro na venda.
-
-**Lista de itens possíveis:**
-
--   Poções
--   Mochis
--   Vitaminas
--   Doces de Experiência
--   Penas de EV
--   Upgrade
--   Gemas de Tipagem
--   Itens de Segurar
--   TR Blank
--   Dubious Disc
--   Barra de Netherite
--   Doces de IV
--   Poké Balls
--   Mega Pedras
--   Ability Patch
-
-## ⏳ Renovação das Raids
-
-Depois da batalha, a Raid entra em recarga e volta a ficar ativa após um certo tempo.
+Esses recursos também alimentam o **Empório de Cristais** (veja [Lendários](lendarios.md)).
 
 {% hint style="warning" %}
-## ⚠️ Atenção
-
-As Raids costumam ser desafiadoras, principalmente para iniciantes. Enfrente-as só quando estiver bem preparado.
+Raids de Cristais são pesadas para iniciante. Monte um time com cura e tipo vantajoso antes de entrar.
 {% endhint %}
 
-## ⚔️ Raid Global
+***
 
-A Raid Global consiste em batalhas importantes contra Pokémon poderosos que aparecem na **Arena Celestial**, erguida sob o olhar silencioso do Trio da Criação, entre as montanhas geladas da Região de Sintra.
+## 🗺️ Raids de Aventuras
 
-Vocês competem contra outros jogadores. **As recompensas dependem da colocação** no ranking daquela raid (dano / desempenho), não só de “ter participado”.
+As **Raids de Aventuras** são o modo que **só abre com Raidite**.
 
-A Raid Global é dividida em duas categorias: **Raid Comum** e **Raid Fragmentada**. As duas seguem o **mesmo relógio**.
+### Como entrar
 
-<figure><img src="../.gitbook/assets/raids/04.png" alt="Bloco da Arena Celestial"><figcaption>Bloco da Arena Celestial</figcaption></figure>
+1. Mine **Raidite** nas camadas de diamante (passo a passo acima).
+2. Leve o Raidite até a entrada da Raid de Aventuras.
+3. Use o minério para **pagar / ativar** a entrada.
+4. Complete o desafio da instância.
 
-**Horário (de 3 em 3 horas):**
+{% hint style="info" %}
+Guarde Raidite extra. Cada entrada consome o minério, então vale a pena minerar um estoque na mesma run de diamante.
+{% endhint %}
+
+***
+
+## 🌐 Raid Global
+
+Evento competitivo na **Arena Celestial** (montanhas geladas da Região de Sintra, sob o Trio da Criação). Você compete **contra outros jogadores**. A recompensa depende da **colocação** (dano / desempenho), não só de ter entrado.
+
+<figure><img src="../.gitbook/assets/04 (1).png" alt="Bloco da Arena Celestial"><figcaption>Arena Celestial</figcaption></figure>
+
+### Horário (de 3 em 3 horas)
 
 `00:00` · `03:00` · `06:00` · `09:00` · `12:00` · `15:00` · `18:00` · `21:00`
 
-{% hint style="info" %}
-Quem melhor se coloca na raid leva mais. Quem só entra e sai recebe menos (ou só a faixa de participante).
-{% endhint %}
+Comando útil: `/raidglobal`.
 
-**Recompensas por colocação:**
+Há dois tipos no **mesmo relógio**:
+
+| Tipo | Tentativas por dia | Pokémon |
+| --- | --- | --- |
+| **Raid Global Comum** | 5 | Formas finais comuns (sem Lendários, UB e Paradoxos) |
+| **Raid Global Fragmentada** | 3 | Lendários, Ultra Beasts, Paradoxos, iniciais e pseudo-lendários |
+
+### Recompensas por colocação
 
 | Colocação | Moedas |
 | --- | --- |
-| 🥇 Top 1 | 100 Moedas |
-| 🥈 Top 2 | 80 Moedas |
-| 🥉 Top 3 | 60 Moedas |
-| 🎖️ Participante | 30 Moedas |
+| 🥇 Top 1 | 100 |
+| 🥈 Top 2 | 80 |
+| 🥉 Top 3 | 60 |
+| 🎖️ Participante | 30 |
 
-### Raid Global Comum
-
-Surgem na Arena Celestial no relógio acima. Por dia, os jogadores têm **5 tentativas**.
-
-**Quais Pokémon?** Formas finais comuns (sem Lendários, Ultra Beasts e Paradoxos).
-
-### Raid Global Fragmentada
-
-Também no relógio de **3 em 3 horas**. Os jogadores podem enfrentá-las **3 vezes por dia**.
-
-**Quais Pokémon?** Lendários, Ultra Beasts, Paradoxos, iniciais e pseudo-lendários.
+{% hint style="info" %}
+Quem termina mais alto leva mais. Quem só entra e sai fica na faixa de participante.
+{% endhint %}
