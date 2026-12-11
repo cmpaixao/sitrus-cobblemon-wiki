@@ -28,7 +28,7 @@ Essas estruturas **não** são o sistema de lendários do Sitrus.
 
 ## Ultra Beasts e Paradoxos
 
-Ultra Beasts e Paradoxos entram no mesmo circuito: **loja dos exploradores**, **empório de cristais**, **raids de cristais** e **raids globais** (principalmente as fragmentadas).
+Ultra Beasts e Paradoxos entram no mesmo circuito: **loja dos exploradores**, **empório de cristais**, **raids de cristais** e **raids globais**.
 
 ## Dica de batalha
 

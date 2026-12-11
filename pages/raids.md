@@ -190,8 +190,6 @@ Raids de 6 e 7 estrelas são conteúdo avançado. Não entre com time de inician
 
 Evento competitivo na **Arena Celestial** (montanhas geladas da Região de Sintra, sob o Trio da Criação). Você compete **contra outros jogadores**. A recompensa depende da **colocação** (dano e desempenho), não só de ter entrado.
 
-Não existe mais Raid Global “comum” nem “fragmentada”: **tudo é Raid Global**.
-
 <figure><img src="../.gitbook/assets/04 (1).png" alt="Bloco da Arena Celestial"><figcaption>Arena Celestial</figcaption></figure>
 
 ### Horário (de 4 em 4 horas)
