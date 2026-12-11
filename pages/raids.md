@@ -6,10 +6,10 @@ Na Região de Sintra existem **três** tipos de raid. Cada um funciona de um jei
 | --- | --- | --- | --- |
 | **Raids de Cristais** | Estruturas no mapa | Interaja no cristal ativo | Pokémon da raid, **sozinho** |
 | **Raids de Aventuras** | Cristal com feixe rosa | Use **Raidite** | **3 ondas** terastalizadas + **chefe** (pseudo-lendário ou fóssil, 6–7 estrelas) |
-| **Raid Global** | Arena Celestial | De **4 em 4 horas** + lendários terça e quinta às **20:30** | Outros jogadores (ranking) |
+| **Raid Global** | Ilha do Coliseu | De **4 em 4 horas** + lendários terça e quinta às **20:30** | Chefe da raid, **em grupo** |
 
 {% hint style="info" %}
-Comece pelas **Raids de Cristais** para treinar. Mine **Raidite** nas camadas de diamante para as **Raids de Aventuras** (6 e 7 estrelas). A **Raid Global** é o evento competitivo da Arena.
+Comece pelas **Raids de Cristais** para treinar. Mine **Raidite** nas camadas de diamante para as **Raids de Aventuras** (6 e 7 estrelas). A **Raid Global** é o evento cooperativo da Ilha do Coliseu.
 {% endhint %}
 
 ***
@@ -188,9 +188,9 @@ Raids de 6 e 7 estrelas são conteúdo avançado. Não entre com time de inician
 
 ## 🌐 Raid Global
 
-Evento competitivo na **Arena Celestial** (montanhas geladas da Região de Sintra, sob o Trio da Criação). Você compete **contra outros jogadores**. A recompensa depende da **colocação** (dano e desempenho), não só de ter entrado.
+A **Raid Global** é um evento **cooperativo**: você e outros jogadores se juntam para batalhar contra o **chefe da raid**. O evento acontece na **Ilha do Coliseu**. A recompensa depende da **colocação** (dano e desempenho), não só de ter entrado.
 
-<figure><img src="../.gitbook/assets/04 (1).png" alt="Bloco da Arena Celestial"><figcaption>Arena Celestial</figcaption></figure>
+<figure><img src="../.gitbook/assets/04 (1).png" alt="Ilha do Coliseu"><figcaption>Ilha do Coliseu</figcaption></figure>
 
 ### Horário (de 4 em 4 horas)
 
