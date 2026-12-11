@@ -36,7 +36,3 @@
 * [🔴 Pokémon Alphas](mecanicas-avancadas/alpha-pokemon.md)
 * [🌍 Formas Regionais](mecanicas-avancadas/formas-regionais.md)
 * [🏆 Ranqueada Sitrus Cobblemon](mecanicas-avancadas/ranqueadasitruscobblemon.md)
-
-## Cosméticos
-
-* [🎨 Galeria de Skins](cosmeticos/skins.md)
