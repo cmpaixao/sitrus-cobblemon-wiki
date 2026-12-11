@@ -89,11 +89,15 @@ Raids de Cristais são pesadas para iniciante. Monte um time com cura e tipo van
 
 As **Raids de Aventuras** são o modo que **só abre com Raidite**.
 
+No mundo, a entrada aparece como um **cristal no chão** com um **feixe de luz rosa/roxo** subindo ao céu. É nesse bloco que você usa o Raidite.
+
+<figure><img src="../.gitbook/assets/raids/raid-aventura.jpg" alt="Entrada de Raid de Aventuras com feixe rosa"><figcaption>Entrada da Raid de Aventuras (feixe rosa)</figcaption></figure>
+
 ### Como entrar
 
 1. Mine **Raidite** nas camadas de diamante (passo a passo acima).
-2. Leve o Raidite até a entrada da Raid de Aventuras.
-3. Use o minério para **pagar / ativar** a entrada.
+2. Encontre o cristal com o **feixe rosa** no mapa.
+3. Interaja no cristal e use o Raidite para **pagar / ativar** a entrada.
 4. Complete o desafio da instância.
 
 {% hint style="info" %}
