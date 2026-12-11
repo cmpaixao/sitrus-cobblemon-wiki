@@ -5,7 +5,7 @@ Na Região de Sintra existem **três** tipos de raid. Cada um funciona de um jei
 | Tipo | Onde | Como entrar | O que enfrenta |
 | --- | --- | --- | --- |
 | **Raids de Cristais** | Estruturas no mapa | Interaja no cristal ativo | Pokémon da raid, **sozinho** |
-| **Raids de Aventuras** | Cristal com feixe rosa | Use **Raidite** | Raids de **6 e 7 estrelas**: **pseudo-lendários** e **fósseis** |
+| **Raids de Aventuras** | Cristal com feixe rosa | Use **Raidite** | **3 ondas** terastalizadas + **chefe** (pseudo-lendário ou fóssil, 6–7 estrelas) |
 | **Raid Global** | Arena Celestial | Relógio de 3 em 3 horas | Outros jogadores (ranking) |
 
 {% hint style="info" %}
@@ -122,11 +122,13 @@ As Raids de Cristais são pesadas para iniciantes. Monte um time com cura e vant
 
 As **Raids de Aventuras** são raids de **6 e 7 estrelas**. Nelas você enfrenta **pseudo-lendários** e **Pokémon fósseis**.
 
-Só entram com **Raidite**.
+Só entra quem usa **Raidite**.
 
 No mundo, a entrada é um **cristal no chão** com um **feixe de luz rosa ou roxo** subindo ao céu. É nesse bloco que você usa o Raidite.
 
 <figure><img src="../.gitbook/assets/raids/raid-aventura.jpg" alt="Entrada de Raid de Aventuras com feixe rosa"><figcaption>Entrada da Raid de Aventuras (feixe rosa)</figcaption></figure>
+
+Antes de entrar, leia a **descrição da raid**. O Pokémon que aparece ali é o **chefe** — o alvo final depois das ondas.
 
 ### O que aparece nessas raids
 
@@ -139,11 +141,43 @@ No mundo, a entrada é um **cristal no chão** com um **feixe de luz rosa ou rox
 
 1. Mine **Raidite** nas camadas de diamante (veja a seção acima).
 2. Encontre o cristal com o **feixe rosa**.
-3. Interaja no cristal e use o Raidite para ativar a entrada.
-4. Complete a raid de **6 ou 7 estrelas**.
+3. Veja a descrição da raid e anote o Pokémon do **chefe**.
+4. Interaja no cristal e use o Raidite para ativar a entrada.
+5. Escolha o caminho e complete as **3 ondas** até o chefe.
 
 {% hint style="info" %}
 Guarde Raidite extra. Cada entrada consome o minério; vale a pena minerar um estoque na mesma sessão de diamante.
+{% endhint %}
+
+### Escolha o caminho (Choose Your Path)
+
+Assim que você entra, abre o menu **Choose Your Path**. Cada opção é uma **tipagem**. Use as setas para ver as opções e confirme o tipo.
+
+A tipagem escolhida define o Pokémon das ondas: você enfrenta um Pokémon **terastalizado** daquele tipo.
+
+<figure><img src="../.gitbook/assets/raids/raid-aventura-caminho.jpg" alt="Menu Choose Your Path na Raid de Aventuras"><figcaption>Ao entrar, escolha a tipagem do caminho</figcaption></figure>
+
+### As 3 ondas e o chefe
+
+A raid não começa no chefe. O percurso é:
+
+1. **Onda 1** — Pokémon terastalizado da tipagem que você escolheu.
+2. **Onda 2** — outro Pokémon terastalizado da mesma lógica de caminho.
+3. **Onda 3** — terceira luta terastalizada.
+4. **Chefe** — o Pokémon da **descrição da raid** (o que você viu **antes** de entrar): o pseudo-lendário ou o fóssil de 6 ou 7 estrelas.
+
+{% hint style="warning" %}
+Leve um time preparado para a **tipagem do caminho** e para o **chefe**. São quatro lutas seguidas.
+{% endhint %}
+
+### Comandos bloqueados
+
+Dentro das Raids de Aventuras **não é permitido** usar comandos de ajuda, como **`/pokeheal`**.
+
+Cure, troque e prepare o time **antes** de gastar o Raidite. Se o time cair no meio das ondas, não dá para curar por comando.
+
+{% hint style="danger" %}
+Sem `/pokeheal` (e comandos do mesmo tipo) enquanto a raid estiver em andamento. Entre só com time cheio e itens de cura no inventário.
 {% endhint %}
 
 {% hint style="warning" %}
