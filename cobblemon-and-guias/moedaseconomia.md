@@ -26,7 +26,15 @@ A primeira e principal moeda do servidor. É obtida através de vendas, tanto de
 
 ## Cristais
 
-Disponíveis após a atualização da 1.8.
+**Cristais** são a moeda **paga** do servidor — o **cash**. Você os gasta no **Empório de Cristais**.
+
+Como obter:
+
+* Compra no **site** do servidor
+* Na compra de **VIP**
+* Nos **kits** dentro do servidor (`/kits`)
+
+<figure><img src="../.gitbook/assets/emporio-cristais.png" alt="Empório de Cristais"><figcaption>Empório de Cristais</figcaption></figure>
 
 ## Pontos
 
@@ -60,7 +68,7 @@ O método mais eficaz de obter esta moeda é através do STS. Dá para capturar 
 
 ### Cristais
 
-Será adicionado na atualização da 1.8.
+Cristais não se farmam no mundo. Vêm do **site**, da compra de **VIP** e dos **kits**. Gaste no **Empório de Cristais**.
 
 ### Pontos
 

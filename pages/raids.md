@@ -110,8 +110,6 @@ Itens para treinar o time, vender ou avançar no servidor, por exemplo:
 * TR em branco, Dubious Disc e barra de netherita
 * Pokébolas, Mega Pedras e Ability Patch
 
-Esses recursos também alimentam o **Empório de Cristais** (veja [Lendários](lendarios.md)).
-
 {% hint style="warning" %}
 As Raids de Cristais são pesadas para iniciantes. Monte um time com cura e vantagem de tipo antes de entrar. O [Amuleto de Captura](#amuleto-de-captura) dobra a chance de pegar o Pokémon da raid.
 {% endhint %}
