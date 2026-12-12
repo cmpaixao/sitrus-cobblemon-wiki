@@ -44,7 +44,7 @@ Disponíveis após a atualização da 1.8.
 
 A moeda da Ranqueada. Você a obtém após batalhar na Arena Ranqueada. Estes troféus podem ser utilizados na Loja Ranqueada para obter itens como os Doces de IV, Adesivo Dourado e Chaves de Lendário. Esta moeda não pode ser negociada entre os players.
 
-<figure><img src="../.gitbook/assets/03.png" alt="Loja Ranqueada com doces, chaves e itens"><figcaption><p>Loja Ranqueada com doces, chaves e itens</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/loja-ranqueada.png" alt="Loja Ranqueada"><figcaption>Loja Ranqueada</figcaption></figure>
 
 ## Moedas dos Exploradores
 
